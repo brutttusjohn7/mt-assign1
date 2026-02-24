@@ -1,0 +1,20 @@
+.Difference
+
+QA Testing:
+>Focuses on preventing defects by improving processes.
+>Performed by Test Engineers
+>Ensure the overall quality of the product
+>Comprises multiple test-regression test,accessibility test,usability test,performance test,etc...
+
+Dev Testing:
+>Focuses on finding and fixing defects in code.
+>Performed by Developers
+>Ensure the correctness of code
+>comprises unit tests.
+
+2.Quality Control(QC):
+
+> Quality control is a reactive approach, focussing on finding and correcting defects.
+> It is the process that ensures the final product meets the required quality standards by identifying and fixing defects before delivery.
+> QC Test is occurs primarily in end of the development cycle during testing phase.
+> Activities including Inspection,Testing,Bug Fixing and User Acceptance Test(UAT)
